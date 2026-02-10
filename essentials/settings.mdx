@@ -1,0 +1,63 @@
+---
+title: "Настройки"
+description: "Глобальные настройки документации"
+---
+
+# Настройки
+
+Все настройки определяются в файле `mint.json` в корне проекта.
+
+## Основные поля
+
+```json
+{
+  "name": "Anisign API",
+  "logo": {
+    "dark": "/logo/dark.svg",
+    "light": "/logo/light.svg"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#0D9373"
+  }
+}
+```
+
+## Цвета
+
+| Поле | Описание |
+|---|---|
+| `primary` | Основной цвет (кнопки, ссылки) |
+| `light` | Светлый вариант для светлой темы |
+| `dark` | Тёмный вариант для тёмной темы |
+
+## SEO
+
+Добавьте метаданные в frontmatter каждой страницы:
+
+```yaml
+---
+title: "Заголовок страницы"
+description: "Описание для поисковиков"
+---
+```
+
+## Аналитика
+
+Mintlify поддерживает интеграции с:
+
+- Google Analytics
+- Plausible
+- PostHog
+- Mixpanel
+- Amplitude
+
+```json
+{
+  "analytics": {
+    "ga4": {
+      "measurementId": "G-XXXXXXXXXX"
+    }
+  }
+}
+```

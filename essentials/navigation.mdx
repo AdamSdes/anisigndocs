@@ -1,0 +1,75 @@
+---
+title: "Навигация"
+description: "Настройка навигации и структуры документации"
+---
+
+# Навигация
+
+## Структура навигации
+
+Навигация настраивается в `mint.json` через поле `navigation`:
+
+```json
+{
+  "navigation": [
+    {
+      "group": "Начало работы",
+      "pages": [
+        "introduction",
+        "quickstart"
+      ]
+    },
+    {
+      "group": "API",
+      "pages": [
+        "api-reference/introduction"
+      ]
+    }
+  ]
+}
+```
+
+## Табы
+
+Табы добавляют верхнюю навигацию:
+
+```json
+{
+  "tabs": [
+    {
+      "name": "API Reference",
+      "url": "api-reference"
+    },
+    {
+      "name": "Guides",
+      "url": "guides"
+    }
+  ]
+}
+```
+
+## Якоря
+
+Якоря отображаются как кнопки под логотипом:
+
+```json
+{
+  "anchors": [
+    {
+      "name": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/anisign"
+    }
+  ]
+}
+```
+
+## Иконки
+
+Mintlify использует [Font Awesome](https://fontawesome.com/icons) для иконок. Используйте имя иконки без префикса `fa-`:
+
+```json
+{
+  "icon": "rocket"
+}
+```

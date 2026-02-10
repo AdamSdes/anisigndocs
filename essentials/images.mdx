@@ -1,0 +1,44 @@
+---
+title: "Изображения"
+description: "Работа с изображениями и медиа"
+---
+
+# Изображения и медиа
+
+## Добавление изображений
+
+Поместите изображения в папку `/images` и используйте стандартный Markdown:
+
+```md
+![Описание](/images/example.png)
+```
+
+## Frame-компонент
+
+Используйте `<Frame>` для красивого отображения с рамкой:
+
+<Frame>
+  <img src="/images/example.png" alt="Пример изображения" />
+</Frame>
+
+## Подписи
+
+<Frame caption="Это подпись к изображению">
+  <img src="/images/example.png" alt="Пример" />
+</Frame>
+
+## Видео
+
+Встраивайте видео через iframe:
+
+```html
+<iframe
+  width="560"
+  height="315"
+  src="https://www.youtube.com/embed/VIDEO_ID"
+  title="Video"
+  frameBorder="0"
+  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+  allowFullScreen
+/>
+```

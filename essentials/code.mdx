@@ -1,0 +1,57 @@
+---
+title: "Примеры кода"
+description: "Блоки кода и подсветка синтаксиса"
+---
+
+# Примеры кода
+
+## Блоки кода
+
+Используйте тройные обратные кавычки для блоков кода:
+
+```javascript
+const greeting = "Hello, Anisign!";
+console.log(greeting);
+```
+
+## Группы кода
+
+Показывайте один и тот же пример на разных языках:
+
+<CodeGroup>
+```javascript JavaScript
+fetch("https://api.anisign.com/v1/data", {
+  method: "GET",
+  headers: {
+    Authorization: "Bearer ask_ваш_ключ",
+  },
+});
+```
+
+```python Python
+import requests
+
+response = requests.get(
+    "https://api.anisign.com/v1/data",
+    headers={"Authorization": "Bearer ask_ваш_ключ"}
+)
+```
+
+```go Go
+req, _ := http.NewRequest("GET", "https://api.anisign.com/v1/data", nil)
+req.Header.Set("Authorization", "Bearer ask_ваш_ключ")
+client := &http.Client{}
+resp, _ := client.Do(req)
+```
+</CodeGroup>
+
+## Подсветка строк
+
+```javascript {3-5}
+const config = {
+  apiKey: "ask_ваш_ключ",
+  baseUrl: "https://api.anisign.com",
+  version: "v1",
+  timeout: 5000,
+};
+```
